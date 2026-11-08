@@ -7,7 +7,7 @@
 substitutions:
   name: "plant-2"
   friendly_name: "Soil - Plant 2"
-  static_ip: "192.168.1.62"
+  static_ip: "192.168.99.162"
 
   # Optional. The defaults are in the base package.
   # sleep_normal_ms:     "7200000"   #  2 h - detect Almost Dry within 2 h

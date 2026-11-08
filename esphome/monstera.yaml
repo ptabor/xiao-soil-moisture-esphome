@@ -1,0 +1,10 @@
+substitutions:
+  name: "monstera"
+  friendly_name: "Soil - Monstera"
+  static_ip: "192.168.99.162"
+  dry_init: "2.400"
+  wet_init: "1.120"
+
+packages:
+  base: !include packages/xiao-soil-moisture-monitor.base.yaml
+  button: !include packages/xiao-soil-moisture-button.yaml

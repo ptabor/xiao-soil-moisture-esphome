@@ -1,0 +1,10 @@
+substitutions:
+  name: "glosnik"
+  friendly_name: "Soil - Glosnik"
+  static_ip: "192.168.99.161"
+  dry_init: "2.400"
+  wet_init: "1.080"
+
+packages:
+  base: !include packages/xiao-soil-moisture-monitor.base.yaml
+  button: !include packages/xiao-soil-moisture-button.yaml
