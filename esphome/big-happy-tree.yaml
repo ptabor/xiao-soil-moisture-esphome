@@ -2,8 +2,8 @@ substitutions:
   name: "big-happy-tree"
   friendly_name: "Soil - Big Happy Tree"
   static_ip: "192.168.99.163"
-  dry_init: "2.350"
-  wet_init: "1.550"
+  dry_init: "2.286"
+  wet_init: "2.074"
 
 packages:
   base: !include packages/xiao-soil-moisture-monitor.base.yaml
